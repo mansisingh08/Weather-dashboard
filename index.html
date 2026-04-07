@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Advanced Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌦️ Weather Dashboard</h1>
+
+    <div class="top-bar">
+        <input type="text" id="city" placeholder="Enter city">
+        <button onclick="getWeather()">Search</button>
+        <button onclick="getLocationWeather()">📍</button>
+        <button onclick="toggleTheme()">🌙</button>
+    </div>
+
+    <div id="loader" class="hidden">Loading...</div>
+
+    <div id="result">Search a city to see weather 🌦️</div>
+
+    <h3>Recent Searches</h3>
+    <ul id="history"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

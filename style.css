@@ -1,0 +1,104 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    transition: all 0.3s ease;
+}
+
+/* Glass container */
+.container {
+    margin: 50px auto;
+    padding: 30px;
+    width: 350px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+/* Input */
+input {
+    padding: 10px;
+    width: 70%;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* Buttons */
+button {
+    padding: 10px 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background: rgba(255,255,255,0.2);
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: rgba(255,255,255,0.4);
+}
+
+/* Result card */
+#result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.15);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+/* Weather icon */
+#result img {
+    width: 80px;
+}
+
+/* Loader */
+#loader {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.hidden {
+    display: none;
+}
+
+/* History */
+#history {
+    padding: 0;
+}
+
+#history li {
+    list-style: none;
+    display: inline-block;
+    margin: 5px;
+    padding: 8px 12px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.2);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#history li:hover {
+    background: rgba(255,255,255,0.5);
+    transform: scale(1.1);
+}
+#history li:hover {
+    background: rgba(255,255,255,0.2);
+}
+
+/* Dark Mode */
+.dark {
+    background: linear-gradient(135deg, #1e1e1e, #000);
+}
+
+/* Weather backgrounds */
+.sunny { background: linear-gradient(135deg, #f6d365, #fda085); }
+.cloudy { background: linear-gradient(135deg, #bdc3c7, #2c3e50); }
+.rainy { background: linear-gradient(135deg, #4facfe, #00f2fe); }
