@@ -1,4 +1,4 @@
-#  Weather Dashboard
+## Weather Dashboard
 
 An interactive weather application that fetches real-time data using API.
 
@@ -9,7 +9,7 @@ An interactive weather application that fetches real-time data using API.
 - Recent search history
 - Dark mode toggle
 
-##  Tech Stack
+## Tech Stack
 - HTML
 - CSS
 - JavaScript
@@ -20,5 +20,5 @@ An interactive weather application that fetches real-time data using API.
 2. Add your API key in script.js
 3. Open index.html in browser
 
-##  Project Goal
+## Project Goal
 This project demonstrates API integration, asynchronous JavaScript, and modern UI design.
