@@ -1,0 +1,16 @@
+{
+  "name": "weather-dashboard-main",
+  "version": "1.0.0",
+  "description": "An interactive weather application that fetches real-time data using API.",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^18.0.7",
+    "express": "^5.3.0"
+  }
+}
